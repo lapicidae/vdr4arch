@@ -1,4 +1,4 @@
-[deps_cxxtools]
+[cxxtools]
 source = "regex"
 url = "https://raw.githubusercontent.com/maekitalo/cxxtools/master/configure.ac"
 regex = 'AC_INIT\(\s*\[?cxxtools\]?,\s*\[?([0-9.]+)\]?'

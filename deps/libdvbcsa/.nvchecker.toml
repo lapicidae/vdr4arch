@@ -1,3 +1,3 @@
-[deps_libdvbcsa]
+[libdvbcsa]
 source = "git"
 git = "https://code.videolan.org/videolan/libdvbcsa.git"

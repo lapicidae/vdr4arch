@@ -1,4 +1,4 @@
-[deps_librepfunc]
+[librepfunc]
 source = "github"
 github = "wirbel-at-vdr-portal/librepfunc"
 use_max_tag = true
