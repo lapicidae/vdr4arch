@@ -1,4 +1,5 @@
-[plugins_vdr-rssreader]
+[vdr-rssreader]
 source = "github"
 github = "rofafor/vdr-plugin-rssreader"
 use_max_tag = true
+prefix = "v"

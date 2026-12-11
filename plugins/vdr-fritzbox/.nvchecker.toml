@@ -1,22 +1,32 @@
-[plugins_vdr-fritzbox]
+[vdr-fritzbox]
 source = "github"
 github = "jowi24/vdr-fritz"
 use_latest_release = true
 
-[plugins_vdr-fritzbox_libconvpp]
-source = "github"
-github = "jowi24/libconvpp"
+# [vdr-fritzbox_libconvpp]
+# source = "git"
+# git = "https://github.com/jowi24/libconvpp"
+# use_commit = true
+# from_pattern = '^(.{7}).*'
+# to_pattern = '\1'
 
-[plugins_vdr-fritzbox_libfritzpp]
-source = "github"
-github = "jowi24/libfritzpp"
-use_max_tag = true
-include_regex = 'vdr-fritz-([\d.]+)'
+# [vdr-fritzbox_libfritzpp]
+# source = "git"
+# git = "https://github.com/jowi24/libfritzpp"
+# use_commit = true
+# from_pattern = '^(.{7}).*'
+# to_pattern = '\1'
 
-[plugins_vdr-fritzbox_liblogpp]
-source = "github"
-github = "jowi24/liblogpp"
+# [vdr-fritzbox_liblogpp]
+# source = "git"
+# git = "https://github.com/jowi24/liblogpp"
+# use_commit = true
+# from_pattern = '^(.{7}).*'
+# to_pattern = '\1'
 
-[plugins_vdr-fritzbox_libnetpp]
-source = "github"
-github = "jowi24/libnetpp"
+# [vdr-fritzbox_libnetpp]
+# source = "git"
+# git = "https://github.com/jowi24/libnetpp.git"
+# use_commit = true
+# from_pattern = '^(.{7}).*'
+# to_pattern = '\1'

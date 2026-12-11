@@ -1,4 +1,5 @@
-[plugins_vdr-iptv]
+[vdr-iptv]
 source = "github"
-github = "rofafor/vdr-plugin-iptv"
+github = "Zabrimus/vdr-plugin-iptv"
 use_max_tag = true
+prefix = "v"

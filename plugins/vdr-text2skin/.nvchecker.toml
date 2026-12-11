@@ -1,3 +1,5 @@
-[plugins_vdr-text2skin]
+[vdr-text2skin]
 source = "github"
-github = "vdr-projects/vdr-plugin-text2skin"
+github = "unf/vdr-plugin-text2skin"
+use_max_tag = true
+prefix = "v"

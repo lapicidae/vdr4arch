@@ -1,4 +1,6 @@
-[plugins_vdr-undelete]
+[vdr-undelete]
 source = "regex"
-url = "https://phivdr.dyndns.org/vdr/vdr-undelete/"
-regex = 'vdr-undelete-([\d.]+).*\.tgz'
+url = "https://web.archive.org/web/http://phivdr.dyndns.org/vdr/vdr-undelete/"
+regex = 'vdr-undelete-([\d.]+(?:-pre\d+)?)\.tgz'
+from_pattern = "-"
+to_pattern = "_"

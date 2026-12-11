@@ -1,4 +1,5 @@
-[plugins_vdr-devstatus]
+[vdr-devstatus]
 source = "gitlab"
 gitlab = "kamel5/devstatus"
 use_max_tag = true
+prefix = "v"

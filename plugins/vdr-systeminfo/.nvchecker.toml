@@ -1,4 +1,5 @@
-[plugins_vdr-systeminfo]
+[vdr-systeminfo]
 source = "github"
 github = "FireFlyVDR/vdr-plugin-systeminfo"
 use_max_tag = true
+prefix = "v"

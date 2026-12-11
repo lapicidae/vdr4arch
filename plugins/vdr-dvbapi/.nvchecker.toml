@@ -1,4 +1,5 @@
-[plugins_vdr-dvbapi]
+[vdr-dvbapi]
 source = "github"
 github = "manio/vdr-plugin-dvbapi"
 use_max_tag = true
+prefix = "v"

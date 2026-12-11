@@ -1,4 +1,4 @@
-[plugins_vdr-pulsecontrol]
+[vdr-pulsecontrol]
 source = "github"
 github = "flensrocker/vdr-plugin-pulsecontrol"
 use_max_tag = true

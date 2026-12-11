@@ -1,4 +1,4 @@
-[plugins_vdr-zappilot]
+[vdr-zappilot]
 source = "github"
 github = "vdr-projects/vdr-plugin-zappilot"
 use_max_tag = true

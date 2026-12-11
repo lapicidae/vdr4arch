@@ -1,4 +1,4 @@
-[plugins_vdr-remoteosd]
+[vdr-remoteosd]
 source = "github"
 github = "vdr-projects/vdr-plugin-remoteosd"
 use_max_tag = true

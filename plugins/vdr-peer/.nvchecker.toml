@@ -1,4 +1,4 @@
-[plugins_vdr-peer]
+[vdr-peer]
 source = "regex"
 url = "http://vdr.schmirler.de"
 regex = 'vdr-peer-([\d.]+)\.tgz'

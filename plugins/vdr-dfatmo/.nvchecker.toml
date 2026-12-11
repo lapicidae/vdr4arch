@@ -1,4 +1,5 @@
-[plugins_vdr-dfatmo]
+[dfatmo]
 source = "github"
 github = "durchflieger/dfatmo"
 use_max_tag = true
+prefix = "v"

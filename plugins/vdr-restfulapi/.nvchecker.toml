@@ -1,4 +1,4 @@
-[plugins_vdr-restfulapi]
+[vdr-restfulapi]
 source = "github"
 github = "yavdr/vdr-plugin-restfulapi"
 # requires a github token

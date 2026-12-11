@@ -1,3 +1,5 @@
-[plugins_vdr-satip]
+[vdr-satip]
 source = "github"
 github = "FireFlyVDR/vdr-plugin-satip"
+use_max_tag = true
+prefix = "v"

@@ -1,4 +1,4 @@
-[plugins_vdr-femon]
+[vdr-femon]
 source = "github"
-github = "rofafor/vdr-plugin-femon"
+github = "wirbel-at-vdr-portal/vdr-plugin-femon"
 use_max_tag = true

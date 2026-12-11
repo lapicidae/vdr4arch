@@ -1,4 +1,5 @@
-[plugins_vdr-extrecmenung]
+[vdr-extrecmenung]
 source = "gitlab"
 gitlab = "kamel5/extrecmenung"
 use_max_tag = true
+prefix = "v"
