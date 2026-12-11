@@ -1,4 +1,5 @@
-[plugins_vdr-osdteletext]
+[vdr-osdteletext]
 source = "github"
 github = "vdr-projects/vdr-plugin-osdteletext"
 use_max_tag = true
+prefix = "v"

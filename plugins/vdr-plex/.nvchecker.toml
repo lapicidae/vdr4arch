@@ -1,4 +1,4 @@
-[plugins_vdr-plex]
+[vdr-plex]
 source = "github"
 github = "chriszero/vdr-plugin-plex"
 use_max_tag = true

@@ -1,4 +1,4 @@
-[plugins_vdr-streamdev]
+[vdr-streamdev]
 source = "github"
 github = "vdr-projects/vdr-plugin-streamdev"
 use_max_tag = true

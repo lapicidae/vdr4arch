@@ -1,3 +1,4 @@
-[plugins_vdr-externalplayer]
+[vdr-externalplayer]
 source = "git"
 git = "https://git.uli-eckhardt.de/vdr-plugin-externalplayer.git"
+prefix = "V"

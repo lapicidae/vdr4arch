@@ -1,4 +1,4 @@
-[plugins_vdr-imonlcd]
+[vdr-imonlcd]
 source = "github"
 github = "vdr-projects/vdr-plugin-imonlcd"
 use_max_tag = true

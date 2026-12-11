@@ -1,4 +1,4 @@
-[plugins_vdr-epgsync]
+[vdr-epgsync]
 source = "github"
 github = "vdr-projects/vdr-plugin-epgsync"
 use_max_tag = true

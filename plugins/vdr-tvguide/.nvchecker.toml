@@ -1,4 +1,5 @@
-[plugins_vdr-tvguide]
+[vdr-tvguide]
 source = "gitlab"
 gitlab = "kamel5/tvguide"
 use_max_tag = true
+prefix = "v"

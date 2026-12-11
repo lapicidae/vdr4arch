@@ -1,4 +1,4 @@
-[plugins_vdr-zaphistory]
+[vdr-zaphistory]
 source = "github"
 github = "vdr-projects/vdr-plugin-zaphistory"
 use_max_tag = true

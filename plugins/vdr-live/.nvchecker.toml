@@ -1,4 +1,4 @@
-[plugins_vdr-live]
+[vdr-live]
 source = "gitea"
 gitea = "MarkusE/vdr-plugin-live"
 host = "codeberg.org"

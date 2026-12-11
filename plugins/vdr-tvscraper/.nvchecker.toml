@@ -1,4 +1,6 @@
-[plugins_vdr-tvscraper]
-source = "github"
-github = "MarkusEh/vdr-plugin-tvscraper"
+[vdr-tvscraper]
+source = "gitea"
+gitea = "MarkusE/vdr-plugin-tvscraper"
+host = "codeberg.org"
 use_max_tag = true
+prefix = "v"

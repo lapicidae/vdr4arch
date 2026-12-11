@@ -1,3 +1,4 @@
-[plugins_vdr-trayopenng]
+[vdr-trayopenng]
 source = "git"
 git = "https://git.uli-eckhardt.de/vdr-plugin-trayopenng.git"
+prefix = "V"

@@ -1,3 +1,6 @@
-[plugins_vdr-play]
-source = "github"
-github = "vdr-projects/vdr-plugin-play"
+[vdr-play]
+source = "git"
+git = "https://github.com/vdr-projects/vdr-plugin-play"
+use_commit = true
+from_pattern = '^(.{7}).*'
+to_pattern = '0.1.14.r21.g\1'

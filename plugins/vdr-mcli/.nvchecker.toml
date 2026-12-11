@@ -1,4 +1,5 @@
-[plugins_vdr-mcli]
+[vdr-mcli]
 source = "github"
 github = "vdr-projects/vdr-plugin-mcli"
 use_max_tag = true
+prefix = "v"
