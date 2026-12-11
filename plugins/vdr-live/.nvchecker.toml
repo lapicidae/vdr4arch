@@ -1,4 +1,6 @@
 [plugins_vdr-live]
-source = "github"
-github = "MarkusEh/vdr-plugin-live"
+source = "gitea"
+gitea = "MarkusE/vdr-plugin-live"
+host = "codeberg.org"
 use_max_tag = true
+prefix = "v"
