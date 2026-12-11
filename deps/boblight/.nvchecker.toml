@@ -1,4 +1,4 @@
-[deps_boblight]
+[boblight]
 source = "github"
 github = "vdr-projects/boblight"
 use_max_tag = true

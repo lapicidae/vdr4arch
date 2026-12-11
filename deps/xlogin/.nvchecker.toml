@@ -1,3 +1,5 @@
-[deps_xlogin]
+[xlogin]
 source = "github"
 github = "joukewitteveen/xlogin"
+from_pattern = '^(.{8}).*'
+to_pattern = '\1'

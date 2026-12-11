@@ -1,4 +1,4 @@
-[deps_lxdvdrip]
+[lxdvdrip]
 #source = "mercurial"
 #mercurial = "http://hg.code.sf.net/p/lxdvdrip/code"
 source = "regex"
