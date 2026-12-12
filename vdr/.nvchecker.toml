@@ -1,3 +1,3 @@
 [vdr]
-source = "git"
-git = "git://git.tvdr.de/vdr.git"
+source = 'git'
+git = 'git://git.tvdr.de/vdr.git'

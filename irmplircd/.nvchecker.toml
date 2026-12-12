@@ -1,3 +1,5 @@
 [irmplircd]
 source = "github"
 github = "realglotzi/irmplircd"
+from_pattern = '^(.{8}).*'
+to_pattern = '\1'

@@ -1,0 +1,5 @@
+[pearldpf-simple]
+source = "github"
+github = "VDR4Arch/pearldpf-simple"
+from_pattern = '^(.{8}).*'
+to_pattern = '\1'

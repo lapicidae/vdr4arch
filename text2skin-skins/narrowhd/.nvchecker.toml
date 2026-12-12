@@ -1,4 +1,4 @@
-[text2skin-skins_narrowhd]
+[text2skin-narrowhd]
 source = "github"
 github = "vdr-projects/text2skin-narrowhd"
 use_max_tag = true

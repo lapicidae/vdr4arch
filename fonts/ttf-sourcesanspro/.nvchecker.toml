@@ -1,4 +1,6 @@
-[fonts_ttf-sourcesanspro]
+[ttf-sourcesanspro]
 source = "github"
-github = "googlefonts/opensans"
-path = "fonts/ttf"
+github = "google/fonts"
+path = "ofl/sourcesanspro"
+from_pattern = '^(.{8}).*'
+to_pattern = '\1'
