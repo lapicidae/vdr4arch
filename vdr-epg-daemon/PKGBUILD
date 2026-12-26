@@ -3,14 +3,14 @@
 # Maintainer: Christopher Reimer <mail+vdr4arch[at]c-reimer[dot]de>
 pkgbase=vdr-epg-daemon
 pkgname=('epgd' 'mariadb-epglv')
-pkgver=1.4.29
+pkgver=1.4.40
 pkgrel=1
 url='https://github.com/horchi/vdr-epg-daemon'
 arch=('x86_64' 'i686' 'arm' 'armv6h' 'armv7h' 'aarch64')
 license=('GPL2')
 makedepends=('curl' 'imlib2' 'jansson' 'libarchive' 'libjpeg-turbo' 'libmariadbclient' 'libmicrohttpd' 'libxslt' 'python')
 source=("$pkgbase-$pkgver.tar.gz::https://github.com/horchi/vdr-epg-daemon/archive/refs/tags/$pkgver.tar.gz")
-sha256sums=('6ff33202fd327eb44f92c02d1aff0284dc4611f0d66cfe4577be700d27ecf5b7')
+sha256sums=('17e6defcdfd2d465c915efbbea8a54c08d5382f87911651e4dc514a2bd3ba179')
 
 build() {
   cd "$srcdir/$pkgbase-$pkgver"

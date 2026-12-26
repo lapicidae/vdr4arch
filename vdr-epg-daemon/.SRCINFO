@@ -1,5 +1,5 @@
 pkgbase = vdr-epg-daemon
-	pkgver = 1.4.29
+	pkgver = 1.4.40
 	pkgrel = 1
 	url = https://github.com/horchi/vdr-epg-daemon
 	arch = x86_64
@@ -18,8 +18,8 @@ pkgbase = vdr-epg-daemon
 	makedepends = libmicrohttpd
 	makedepends = libxslt
 	makedepends = python
-	source = vdr-epg-daemon-1.4.29.tar.gz::https://github.com/horchi/vdr-epg-daemon/archive/refs/tags/1.4.29.tar.gz
-	sha256sums = 6ff33202fd327eb44f92c02d1aff0284dc4611f0d66cfe4577be700d27ecf5b7
+	source = vdr-epg-daemon-1.4.40.tar.gz::https://github.com/horchi/vdr-epg-daemon/archive/refs/tags/1.4.40.tar.gz
+	sha256sums = 17e6defcdfd2d465c915efbbea8a54c08d5382f87911651e4dc514a2bd3ba179
 
 pkgname = epgd
 	pkgdesc = write epg data to a mysql database
