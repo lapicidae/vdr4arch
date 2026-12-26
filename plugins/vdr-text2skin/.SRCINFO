@@ -1,6 +1,6 @@
 pkgbase = vdr-text2skin
 	pkgdesc = VDR Text2Skin Plugin
-	pkgver = 2.0.1
+	pkgver = 2.1.1
 	pkgrel = 1
 	url = https://github.com/unf/vdr-plugin-text2skin
 	arch = x86_64
@@ -14,7 +14,7 @@ pkgbase = vdr-text2skin
 	depends = graphicsmagick
 	depends = vdr-api=13
 	backup = etc/vdr/conf.avail/50-text2skin.conf
-	source = vdr-text2skin-2.0.1.tar.gz::https://github.com/unf/vdr-plugin-text2skin/archive/v2.0.1.tar.gz
-	md5sums = 674c2a068b5d21a35571fe77c8d3d20f
+	source = vdr-text2skin-2.1.1.tar.gz::https://github.com/unf/vdr-plugin-text2skin/archive/v2.1.1.tar.gz
+	md5sums = 0d105a20d4c61c7520d82097e358a467
 
 pkgname = vdr-text2skin

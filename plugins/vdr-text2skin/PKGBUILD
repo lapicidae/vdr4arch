@@ -2,7 +2,7 @@
 
 # Maintainer: Christopher Reimer <mail+vdr4arch[at]c-reimer[dot]de>
 pkgname=vdr-text2skin
-pkgver=2.0.1
+pkgver=2.1.1
 _vdrapi=13
 pkgrel=1
 pkgdesc="VDR Text2Skin Plugin"
@@ -14,7 +14,7 @@ makedepends=('git')
 _plugname=${pkgname//vdr-/}
 source=("$pkgname-$pkgver.tar.gz::https://github.com/unf/vdr-plugin-text2skin/archive/v$pkgver.tar.gz")
 backup=("etc/vdr/conf.avail/50-$_plugname.conf")
-md5sums=('674c2a068b5d21a35571fe77c8d3d20f')
+md5sums=('0d105a20d4c61c7520d82097e358a467')
 
 prepare() {
   cd "${srcdir}/vdr-plugin-${_plugname}-${pkgver}"
