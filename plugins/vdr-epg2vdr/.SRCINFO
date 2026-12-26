@@ -1,6 +1,6 @@
 pkgbase = vdr-epg2vdr
 	pkgdesc = Used to retrieve EPG data into the VDR
-	pkgver = 1.2.34
+	pkgver = 1.2.35
 	pkgrel = 1
 	url = https://github.com/horchi/vdr-plugin-epg2vdr
 	arch = x86_64
@@ -18,7 +18,7 @@ pkgbase = vdr-epg2vdr
 	depends = vdr-api=13
 	backup = etc/vdr/conf.avail/50-epg2vdr.conf
 	backup = var/lib/vdr/plugins/epg2vdr/epg.dat
-	source = vdr-epg2vdr-1.2.34.tar.gz::https://github.com/horchi/vdr-plugin-epg2vdr/archive/refs/tags/1.2.34.tar.gz
-	sha256sums = 7299fde498f30a868ec12aa1e48c484fba7fcbadbd9cb24a109215cae2821830
+	source = vdr-epg2vdr-1.2.35.tar.gz::https://github.com/horchi/vdr-plugin-epg2vdr/archive/refs/tags/1.2.35.tar.gz
+	sha256sums = 699cdc8d606b184411d356031a9f4c2dc718dc47f59ad83b626e4a3b0faa02f4
 
 pkgname = vdr-epg2vdr
